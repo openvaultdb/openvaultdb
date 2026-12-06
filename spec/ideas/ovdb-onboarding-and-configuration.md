@@ -135,7 +135,7 @@ each keep parity and the four canonical journeys passing.
 | Should-be-true | DataTug CLI works against a local OVDB server with a read-only token created by `ovdb token create` | First increment runs `datatug query run` end-to-end |
 | Should-be-true | A one-time login link is an acceptable step before the web console | Journey B observations; landing-page visits without a session |
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:**
   [first-run-onboarding](../features/first-run-onboarding/README.md),

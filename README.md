@@ -2,7 +2,7 @@
 
 OpenVaultDB is a user-controlled private data vault and database layer for applications and AI agents. The project is intended to let users own application data, publish schemas as ModelSpec, grant narrow capabilities, audit access, and move between storage providers without trusting any single application or backend with unchecked authority.
 
-This repository is the public gravity point for OpenVaultDB specifications, architecture review, security model review, SpecScore reports, contributors, and project-level decisions. Implementation work lives in the implementation repositories.
+This repository is the public gravity point for OpenVaultDB specifications, architecture review, security model review, SpecsCore reports, contributors, and project-level decisions. Implementation work lives in the implementation repositories.
 
 ## DataTug session-storage architecture
 
@@ -28,9 +28,9 @@ Specifications use RFC terminology:
 - MAY is optional behavior.
 - Informative guidance explains tradeoffs without creating a requirement.
 
-## SpecScore Workflow
+## SpecsCore Workflow
 
-This repository is initialized with the SpecScore CLI. SpecScore is a first-class part of the development workflow.
+This repository is initialized with the SpecsCore CLI. SpecsCore is a first-class part of the development workflow.
 
 Common commands:
 
@@ -40,7 +40,7 @@ specscore spec lint --fix --caller codex
 specscore config show --caller codex
 ```
 
-Before merging specification changes, contributors SHOULD run SpecScore lint and fix every error. Warnings should be resolved or explicitly documented.
+Before merging specification changes, contributors SHOULD run SpecsCore lint and fix every error. Warnings should be resolved or explicitly documented.
 
 ## Repository Structure
 

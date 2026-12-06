@@ -66,7 +66,7 @@ audit:
   path: ./audit.log
 ```
 
-> **Open question**: Should `ovdb.yaml` be a SpecScore-validated schema? This would allow linting configuration files before deployment.
+> **Open question**: Should `ovdb.yaml` be a SpecsCore-validated schema? This would allow linting configuration files before deployment.
 
 ## Production Self-Hosting (Draft)
 
