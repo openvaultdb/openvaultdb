@@ -2,7 +2,7 @@
 
 ## Current Proposal
 
-OpenVaultDB is a user-controlled private data vault and database layer for applications and AI agents. This repository is the canonical public home for specifications, architecture documentation, security model, SpecScore workflow, contributors, and project-level decisions.
+OpenVaultDB is a user-controlled private data vault and database layer for applications and AI agents. This repository is the canonical public home for specifications, architecture documentation, security model, SpecsCore workflow, contributors, and project-level decisions.
 
 The proposed MVP uses InGitDB/GitHub-backed storage first, with explicit application registration, capability-based permissions, append-only audit logging, migration planning, and CLI-first workflows. SQLite is the second backend target and Firestore is third. The MVP does not encrypt vault data.
 

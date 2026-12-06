@@ -96,7 +96,7 @@ Timebox: a verified issuer allowlist with one entry (Sneat.co), identity keyed b
 | Should-be-true | The Sneat backend's existing verification can serve DataTug without new Sneat work | Read `sneat-co/ovdb` backend routes for device and token exchange; list what a direct Sneat-token call would need |
 | Might-be-true | ID-token revocation lag of about one hour is acceptable to the founder and users | Founder ruling; confirm no OVDB capability needs faster revocation |
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** TBD at spec time (an external-identity sign-in feature; a public-demo access policy feature).
 - **Existing Features affected:** [Cloud CLI device login](../features/cloud-cli-device-login/README.md) (still cites superseded 0004); [Sneat.app Space Export to GitHub](../features/sneat-space-export/README.md) (named in 0005); the OVDB token and capability model (`openvaultdb-go` `pkg/auth`, and the auth spec in this repo if present) and OVDB Cloud device authorization would be extended.

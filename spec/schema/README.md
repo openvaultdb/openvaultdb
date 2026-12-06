@@ -27,7 +27,7 @@ Index OpenVaultDB schema and migration specifications.
 
 - Schema changes MUST be explicit and reviewable.
 - OpenVaultDB MUST treat ModelSpec as the logical schema contract and accept JSON AST serialization first for MVP ingestion.
-- OpenVaultDB MUST NOT make SpecScore a runtime dependency merely because SpecScore can validate ModelSpec.
+- OpenVaultDB MUST NOT make SpecsCore a runtime dependency merely because SpecsCore can validate ModelSpec.
 - Migrations MUST be permission-aware, checkpointed or idempotent, and auditable.
 - Destructive changes MUST require user approval.
 

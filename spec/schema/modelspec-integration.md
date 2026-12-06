@@ -3,7 +3,7 @@
 ## Purpose
 
 Define how OpenVaultDB consumes ModelSpec without making OpenVaultDB dependent on
-SpecScore or on any specific backend.
+SpecsCore or on any specific backend.
 
 ## Key Concepts
 
@@ -25,8 +25,8 @@ SpecScore or on any specific backend.
 - The first backend generator SHOULD target a GitHub repository using InGitDB layout.
 - OpenVaultDB MUST keep backend choice under vault control.
 - OpenVaultDB MAY accept app-provided ModelSpec projection hints, but those hints MUST be advisory and non-authoritative.
-- OpenVaultDB MUST NOT treat SpecScore as the owner of ModelSpec semantics.
-- OpenVaultDB MUST NOT require SpecScore at runtime unless an implementation explicitly embeds SpecScore validation tooling.
+- OpenVaultDB MUST NOT treat SpecsCore as the owner of ModelSpec semantics.
+- OpenVaultDB MUST NOT require SpecsCore at runtime unless an implementation explicitly embeds SpecsCore validation tooling.
 - OpenVaultDB MUST keep permissions, RBAC, OAuth, audit policy, encryption policy, workflows, deployment, and UI outside ModelSpec semantics.
 
 ## End-To-End Flow
@@ -87,7 +87,7 @@ to `stdout` for human-oriented commands.
 ## Risks
 
 - Treating projection hints as authoritative would move storage decisions back into applications.
-- Confusing SpecScore validation with ModelSpec ownership would couple OpenVaultDB to the wrong project.
+- Confusing SpecsCore validation with ModelSpec ownership would couple OpenVaultDB to the wrong project.
 - Permission labels can be mistaken for ModelSpec semantics unless OpenVaultDB keeps them separate.
 - Backend generators can lose constraints if unsupported target features are not reported.
 
@@ -101,7 +101,7 @@ None at this time.
 - The vault can load current and target ModelSpec versions and produce a reviewable migration plan.
 - The vault can generate backend metadata while preserving that the vault has final backend authority.
 - The first backend generator target is documented as GitHub repository storage using InGitDB layout.
-- OpenVaultDB documentation states that it depends on ModelSpec, not SpecScore.
+- OpenVaultDB documentation states that it depends on ModelSpec, not SpecsCore.
 
 ## Related Specifications
 

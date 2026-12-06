@@ -75,8 +75,8 @@ Implementation-independent specifications for OpenVaultDB.
 |---|---|
 | [rfcs/](rfcs/README.md) | Proposal process for material changes. |
 | [decisions/](decisions/README.md) | Architectural decision record index. |
-| [features/](features/README.md) | SpecScore feature specifications. |
-| [ideas/](ideas/README.md) | SpecScore pre-spec ideas. |
+| [features/](features/README.md) | SpecsCore feature specifications. |
+| [ideas/](ideas/README.md) | SpecsCore pre-spec ideas. |
 
 ## Normative Guidance
 
