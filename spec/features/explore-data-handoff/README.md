@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 # Feature: Explore data hand-off
@@ -201,4 +201,4 @@ for 10 minutes)" instead of naming DataTug.app).
 - Deferred: running DataTug from the TUI or CLI ("Run it now").
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

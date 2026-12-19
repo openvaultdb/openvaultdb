@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/decision-specification
+format: https://specscore.org/decision-specification
 status: Superseded
 ---
 
@@ -128,4 +128,7 @@ None observed yet.
 ## Resolution
 
 Decision 0004 rooted OpenVaultDB Cloud's human identity in a consumer's Firebase project and made that consumer's UID the canonical OpenVaultDB principal, which makes multi-provider authentication unsatisfiable and couples OpenVaultDB's trust boundary to one consumer.
-*This document follows the https://specscore.md/decision-specification*
+*This document follows the https://specscore.org/decision-specification*
+
+---
+*This document follows the https://specscore.org/decision-specification*

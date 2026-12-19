@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Specified
 ---
 # Idea: OpenVaultDB onboarding, configuration and AI storage experience
@@ -209,4 +209,4 @@ ready with fixes; after this round the specifications are approved for planning.
   onboarding keep recommending inGitDB only?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

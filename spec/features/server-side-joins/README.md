@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -1397,4 +1397,4 @@ A. The status and code of relational-profile refusals. Closed: a 400 `invalid_tu
    `TestClassifierRefusalsOfADocumentTheSingleCollectionValidatorAcceptsAreClientErrors`.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

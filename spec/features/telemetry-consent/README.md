@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 # Feature: Telemetry consent
@@ -320,4 +320,4 @@ Change it any time: ovdb telemetry enable / ovdb telemetry disable
 - Should crash reports become a separate opt-in channel later?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Draft
 ---
 # Idea: Generalize OVDB sign-in to multiple federated providers, Sneat.co first
@@ -116,4 +116,4 @@ Timebox: a verified issuer allowlist with one entry (Sneat.co), identity keyed b
 - Ruling needed from the founder: ratify or change the anonymous-browse, sign-in-for-value recommendation.
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*
