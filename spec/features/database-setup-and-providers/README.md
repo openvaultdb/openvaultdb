@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 # Feature: Database setup and storage choices
@@ -334,4 +334,4 @@ What next?
 - Should the inGitDB "with Git history" copy depend on `git` being installed?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

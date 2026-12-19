@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 # Feature: Configuration parity
@@ -369,4 +369,4 @@ not their items yet.
 - Is a pseudo-terminal end-to-end test for Journey A worth its flakiness on Windows?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

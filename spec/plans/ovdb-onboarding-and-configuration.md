@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/plan-specification
+format: https://specscore.org/plan-specification
 status: Approved
 ---
 # Plan: OVDB onboarding and configuration
@@ -913,4 +913,4 @@ CLI-computed `path` field alongside the untouched `key`/`data` instead, keeping 
 promise while giving `set`/`add`/`delete`-style symmetry (implementation amendments below).
 
 ---
-*This document follows the https://specscore.md/plan-specification*
+*This document follows the https://specscore.org/plan-specification*

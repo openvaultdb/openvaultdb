@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 # Feature: Database context and navigation
@@ -346,4 +346,4 @@ API MUST refuse project-scope writes authenticated only by a session cookie.
 - Should `--field` support nested field paths?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

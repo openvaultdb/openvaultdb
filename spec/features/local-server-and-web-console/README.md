@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 # Feature: Local server and web console
@@ -556,4 +556,4 @@ on the file itself at start and after every write (`REQ:owner-only-state` above)
 longer depends only on inheritance.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
